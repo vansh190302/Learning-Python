@@ -1,0 +1,13 @@
+a= "!!!vansh !!! vansh!!!!!! Kushwaha !!!!"
+print(a)
+print(a.upper())
+print(a.lower())
+print (a.split())
+print(a.split("!!!"))
+print(a.capitalize())
+print(a.rstrip("!"))
+print(a.replace("Kushwaha" , "Vansh"))
+print(a.count("vansh"))
+print(a.find("Kushwaha"))
+# print(a.index("asdjna"))
+print (a.title())
