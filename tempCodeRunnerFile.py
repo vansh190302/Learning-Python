@@ -1,1 +1,2 @@
-from functools 
+
+#     print(j)
