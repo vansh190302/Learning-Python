@@ -1,6 +1,7 @@
 class myclass:
     def __init__(self,value):
         self._value = value
+        print(f"The original Value is {value}")
 
     def show(self):
         print(f"The value is {self._value}")
@@ -11,7 +12,7 @@ class myclass:
     def ten_value(self , new_value):
         self._value = new_value/10
 
-obj = myclass(10)
+obj = myclass(100)
 obj.ten_value = 67
 print(obj.ten_value)
 obj.show()
