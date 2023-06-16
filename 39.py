@@ -1,6 +1,6 @@
 x = [1,2,3,4,2]
-print(dir(x))
-# print(x.count(2))r
+# print(dir(x))
+print(x.count(2))
 x.pop()
 for i in x:
     print(i)

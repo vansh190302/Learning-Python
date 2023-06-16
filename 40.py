@@ -12,4 +12,3 @@ vansh = programmer("Vansh" , 1 , "Python")
 print(vansh.name)
 print(vansh.id)
 print(vansh.lang)
-        

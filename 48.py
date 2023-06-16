@@ -9,5 +9,5 @@ print(next(gen))
 print(next(gen))
 print(next(gen))
 
-# for j in gen:
-#     print(j)
+for j in gen:
+    print(j)
