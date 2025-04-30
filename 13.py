@@ -30,4 +30,15 @@ if ans1.lower() == ans[0]:
 
 else:
     print("Galat Jawab, Tumse na ho paai",0,"INR\n")
-    
+# ques = ["ques 1", "ques 2", "ques 3", "ques 4", "ques 5"]
+# ans = ["ans 1", "ans 2", "ans 3", "ans 4", "ans 5"]
+# a = 1000
+# b = 0
+# for i in range(len(ques)):
+#     answer = input(ques[i]+"\n")
+#     if answer.lower() == ans[i]:
+#         print("Correct Answer")
+#         b+=a
+#     else:
+#         print("Wrong Answer")
+# print(f"You have received a total of {b} amount")
