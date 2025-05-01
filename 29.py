@@ -1,7 +1,7 @@
 class person:
     name = "Vansh"
     occupation = "Software Developer"
-    Age = 21
+    Age = 24
     def info(self):
         print(f"{self.name} is a {self.occupation}")
 a = person()
