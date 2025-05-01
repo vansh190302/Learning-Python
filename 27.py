@@ -10,7 +10,7 @@ print(newl)
 
 def filter_func(a):
     return a%2 == 0
- 
+
 newf = list(filter(filter_func , l))
 print(newf)
 
@@ -19,3 +19,7 @@ from functools import reduce
 sum = lambda x,y: x+y
 sumlist = reduce(sum , newl)
 print(sumlist)
+# a = 0
+# for i in range(len(newl)):
+#     a+=newl[i]
+# print (a)
