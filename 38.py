@@ -5,7 +5,7 @@ class employee:
     
     @classmethod
     def changecompany(cls , newcompany):
-        cls.company = newcompany
+        cls.company = newcompany 
 
 e = employee()
 e.name = "Vansh"

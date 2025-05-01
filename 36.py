@@ -2,7 +2,7 @@ class math:
     def __init__(self , num):
         self.num = num
     def addtonum(self, n):
-        self.num = self.num + n
+        self.num = self.num + n #self.num+=n
     def add(self,*num):
         sum = 0
         for i in num:
