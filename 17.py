@@ -12,4 +12,3 @@ print(marks.values())
 
 for a in marks.keys():
     print (f"The value corresponding to the {a} is  {marks[a]}")
-    

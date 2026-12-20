@@ -1,16 +1,24 @@
-def factorial(num):
-    if (num==1 or num ==0):
+a= int(input("Enter the number: "))
+
+l=[]
+
+
+def fibonacci(a,b=0,c=1):
+    
+    if a<=1:
+        exit
+    else:
+        l.append(b)
+        fibonacci(a-1,c,b+c)
+
+fibonacci(a)
+def factorial(a):
+    if a==0 or a==1:
         return 1
     else:
-        return num*factorial(num-1)
-a = factorial(8)
-print(a)
+        return factorial(a-1) * a
 
-def fibonacci(num):
-    if (num ==0 or num ==1):
-        return num
-    else:
-        return  fibonacci(num-1) + fibonacci(num-2)
-num1 = int(input("Enter the Number "))
-a= fibonacci(num1)
-print(a)
+print(factorial(a))
+
+
+print(l)
